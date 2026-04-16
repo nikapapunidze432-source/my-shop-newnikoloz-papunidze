@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+
+        section{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+          
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>STEP</h1>
+            </div>
+           
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
+                <div class="cart-icon" onclick="window.location.href='basket.html'" style="cursor: pointer;">
+                    <span class="cart-count">0</span>
+                    🛒
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <h2>Fast And Efficient, Online Ordering You Must Try.</h2>
+        </section>
+
+
+        <div class="container">
+
+            <aside class="sidebar">
+                <h3>Filter</h3>
+                <div class="filter-group">
+
+                    <label class="checkbox"> <input type="checkbox" value="no nuts"> no nuts
+                    </label>
+
+                    <label class="checkbox">
+
+                        <input type="checkbox" value="vegetarian only"> vegetarian only
+                    </label>
+                   
+                </div>
+                <div class="filter-actions">
+                    <button class="btn-reset">RESET</button>
+                    <button class="btn-apply">APPLY FILTER</button>
+                </div>
+            </aside>
+
+            <section class="products">
+                <div class="categories">
+                      <nav id="nav"></nav>
+                    <section id="section"></section>
+                </div>
+                <div class="product-list"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; <strong>Step Ordering</strong> 2026, All rights reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
